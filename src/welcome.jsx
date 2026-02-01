@@ -1,6 +1,7 @@
-function welcome(props) {
-    return(
-        <h2>Chào mừng{props.name}</h2>
-    )
+function Welcome(props) {
+  return (
+    <h2>Chào mừng {props.name}</h2>
+  );
 }
-export default welcome
+
+export default Welcome;

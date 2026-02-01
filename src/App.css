@@ -40,3 +40,12 @@
 .read-the-docs {
   color: #888;
 }
+
+.title{
+  padding: 5px 10px;
+  background-color: aquamarine;
+}
+p{
+  font-weight: bold;
+  font-size: 25px;
+}
